@@ -15,14 +15,14 @@ class Solution {
         ArrayList<Node> arr = new ArrayList<>();
         inOrder(root,arr);
         Collections.reverse(arr);
-        
+
         for(int i =0 ; i < arr.size(); i++){
             int val = arr.get(i).data;
             arr.get(i).data = sum;
             sum += val;
         }
-        
-    
+
+
     }
     void inOrder(Node root, ArrayList<Node> arr){
         if(root == null) return ;
